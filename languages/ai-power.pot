@@ -1,0 +1,1244 @@
+# Copyright (C) 2024 Rodrigo Matheus
+# This file is distributed under the same license as the AI Power package.
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Power 1.0.0\n"
+"Report-Msgid-Bugs-To: rodrigorizando@gmail.com\n"
+"POT-Creation-Date: 2024-01-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: ai-power.php:25
+msgid "AI Power"
+msgstr ""
+
+#: includes/plugin_includes.php:15
+msgid "AI Power"
+msgstr ""
+
+#: includes/plugin_includes.php:25
+msgid "Dashboard"
+msgstr ""
+
+#: includes/plugin_includes.php:35
+msgid "AI Prompts"
+msgstr ""
+
+#: includes/plugin_includes.php:45
+msgid "Sources"
+msgstr ""
+
+#: includes/plugin_includes.php:55
+msgid "Logs"
+msgstr ""
+
+#: includes/plugin_includes.php:65
+msgid "Settings"
+msgstr ""
+
+#: includes/plugin_includes.php:75
+msgid "AI Power Dashboard"
+msgstr ""
+
+#: includes/plugin_includes.php:79
+msgid "Welcome to AI Power!"
+msgstr ""
+
+#: includes/plugin_includes.php:80
+msgid "Generate high-quality content automatically using AI technology."
+msgstr ""
+
+#: includes/plugin_includes.php:84
+msgid "Quick Start"
+msgstr ""
+
+#: includes/plugin_includes.php:85
+msgid "Create your first AI Prompt"
+msgstr ""
+
+#: includes/plugin_includes.php:86
+msgid "Add a content source"
+msgstr ""
+
+#: includes/plugin_includes.php:87
+msgid "Configure API keys"
+msgstr ""
+
+#: includes/plugin_includes.php:91
+msgid "Statistics"
+msgstr ""
+
+#: includes/plugin_includes.php:92
+msgid "AI Prompts:"
+msgstr ""
+
+#: includes/plugin_includes.php:93
+msgid "Sources:"
+msgstr ""
+
+#: includes/plugin_includes.php:94
+msgid "Logs:"
+msgstr ""
+
+#: includes/plugin_includes.php:98
+msgid "Support"
+msgstr ""
+
+#: includes/plugin_includes.php:99
+msgid "Visit our website"
+msgstr ""
+
+#: includes/plugin_includes.php:100
+msgid "Get support"
+msgstr ""
+
+#: includes/settings-page.php:15
+msgid "AI Power"
+msgstr ""
+
+#: includes/settings-page.php:25
+msgid "OpenAI API Key"
+msgstr ""
+
+#: includes/settings-page.php:32
+msgid "Envato License"
+msgstr ""
+
+#: includes/settings-page.php:34
+msgid "Paste your license code purchased from Envato here."
+msgstr ""
+
+#: includes/settings-page.php:39
+
+
+
+#: includes/ai-prompts/cpt-ai-prompt.php:25
+msgid "AI Prompts"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:26
+msgid "AI Prompt"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:27
+msgid "AI Prompts"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:28
+msgid "Add New"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:29
+msgid "Add New AI Prompt"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:30
+msgid "Edit AI Prompt"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:31
+msgid "New AI Prompt"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:32
+msgid "View AI Prompt"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:33
+msgid "Search AI Prompts"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:34
+msgid "No AI Prompts found"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:35
+msgid "No AI Prompts found in trash"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:48
+msgid "AI Prompt Settings"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:62
+msgid "Assistant Instructions"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:65
+msgid "General instructions for the AI assistant"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:70
+msgid "Content Prompt"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:73
+msgid "Specific prompt for content generation"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:78
+msgid "AI Model"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:85
+msgid "AI model to be used"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:90
+msgid "Cron Expression"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:93
+msgid "Cron expression for automatic execution (e.g.: */5 * * * *)"
+msgstr ""
+
+#: includes/ai-prompts/cpt-ai-prompt.php:108
+msgid "GPT-4o Mini (default)"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:18
+msgid "List of all site categories"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:19
+msgid "Available categories: [categories]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:22
+msgid "Specific category name by ID"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:23
+msgid "Category: [category-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:26
+msgid "Description of the specific category"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:27
+msgid "Description: [category-description-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:30
+msgid "Total number of posts in the category"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:31
+msgid "Total: [category-count-5] posts"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:34
+msgid "List of post titles from a category (limited by max)"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:35
+msgid "Category posts: [category-posts-5-max-10]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:40
+msgid "Current date in WordPress default format"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:41
+msgid "Today is [date-now]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:44
+msgid "Current date with custom format (PHP date format)"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:45
+msgid "Date: [date-now:d/m/Y]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:48
+msgid "Current time"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:49
+msgid "Current time: [time-now]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:52
+msgid "Time with custom format"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:53
+msgid "Time: [time-now:H:i:s]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:56
+msgid "Day of the week name"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:57
+msgid "Today is [day-name]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:60
+msgid "Month name"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:61
+msgid "Month: [month-name]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:64
+msgid "Season of the year"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:65
+msgid "Season: [season]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:70
+msgid "Specific user name by ID"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:71
+msgid "Author: [author-1]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:74
+msgid "Specific user email by ID"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:75
+msgid "Email: [author-email-1]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:78
+msgid "Biography of the specific user"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:79
+msgid "Bio: [author-bio-1]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:82
+msgid "Site name configured in WordPress"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:83
+msgid "Site: [site-name]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:86
+msgid "Site base URL"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:87
+msgid "URL: [site-url]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:90
+msgid "Site description"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:91
+msgid "Description: [site-description]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:94
+msgid "Site slogan/tagline"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:95
+msgid "Tagline: [site-tagline]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:100
+msgid "List of recent post titles"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:101
+msgid "Recent posts: [recent-posts-max-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:104
+msgid "List of popular post titles (by comments)"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:105
+msgid "Popular posts: [popular-posts-max-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:108
+msgid "Popular posts from a specific category"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:109
+msgid "Popular posts from category: [popular-posts-category-5-max-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:112
+msgid "Popular posts from a specific tag"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:113
+msgid "Popular posts from tag: [popular-posts-tag-10-max-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:116
+msgid "Related posts from a specific category"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:117
+msgid "Related: [related-posts-5-max-3]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:120
+msgid "Total number of published posts on the site"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:121
+msgid "Total: [post-count] posts"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:124
+msgid "Total number of comments on the site"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:125
+msgid "Total: [comment-count] comments"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:130
+msgid "Main keyword suggested for the category"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:131
+msgid "Focus: [focus-keyword-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:134
+msgid "SEO title suggested for the category"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:135
+msgid "SEO Title: [seo-title-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:138
+msgid "Meta description suggested for the category"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:139
+msgid "Meta: [meta-description-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:144
+msgid "Site views today (if available)"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:145
+msgid "Views today: [views-today]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:148
+msgid "Trending topics based on recent posts"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:149
+msgid "Trending topics: [trending-topics-max-5]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:154
+msgid "Main site language"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:155
+msgid "Language: [language]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:158
+msgid "Configured timezone"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:159
+msgid "Timezone: [timezone]"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:162
+msgid "Site administrator email"
+msgstr ""
+
+#: includes/ai-prompts/variables-processor.php:163
+msgid "Admin: [admin-email]"
+msgstr ""
+
+#: includes/sources/cpt-source.php:8
+msgid "Sources"
+msgstr ""
+
+#: includes/sources/cpt-source.php:9
+msgid "Source"
+msgstr ""
+
+#: includes/sources/cpt-source.php:10
+msgid "Sources"
+msgstr ""
+
+#: includes/sources/cpt-source.php:11
+msgid "New Source"
+msgstr ""
+
+#: includes/sources/cpt-source.php:12
+msgid "Add New Source"
+msgstr ""
+
+#: includes/sources/cpt-source.php:13
+msgid "Edit Source"
+msgstr ""
+
+#: includes/sources/cpt-source.php:14
+msgid "New Source"
+msgstr ""
+
+#: includes/sources/cpt-source.php:15
+msgid "View Source"
+msgstr ""
+
+#: includes/sources/cpt-source.php:16
+msgid "Search Sources"
+msgstr ""
+
+#: includes/sources/cpt-source.php:17
+msgid "No sources found"
+msgstr ""
+
+#: includes/sources/cpt-source.php:18
+msgid "No source in the trash"
+msgstr ""
+
+#: includes/sources/cpt-source.php:25
+msgid "Sources"
+msgstr ""
+
+#: includes/sources/cpt-source.php:32
+msgid "Source Configuration"
+msgstr ""
+
+#: includes/sources/cpt-source.php:37
+msgid "RSS Feed"
+msgstr ""
+
+#: includes/sources/cpt-source.php:38
+msgid "Google News"
+msgstr ""
+
+#: includes/sources/cpt-source.php:39
+msgid "Bing News"
+msgstr ""
+
+#: includes/sources/cpt-source.php:40
+msgid "Page scraper"
+msgstr ""
+
+#: includes/sources/cpt-source.php:41
+msgid "Reddit"
+msgstr ""
+
+#: includes/sources/cpt-source.php:42
+msgid "Reddit search"
+msgstr ""
+
+#: includes/sources/cpt-source.php:43
+msgid "YouTube"
+msgstr ""
+
+#: includes/sources/cpt-source.php:44
+msgid "Vimeo"
+msgstr ""
+
+#: includes/sources/cpt-source.php:45
+msgid "Dailymotion"
+msgstr ""
+
+#: includes/sources/cpt-source.php:46
+msgid "SoundCloud"
+msgstr ""
+
+#: includes/sources/cpt-source.php:47
+msgid "iTunes"
+msgstr ""
+
+#: includes/sources/cpt-source.php:48
+msgid "Flickr"
+msgstr ""
+
+#: includes/sources/cpt-source.php:49
+msgid "Medium search"
+msgstr ""
+
+#: includes/sources/cpt-source.php:50
+msgid "Medium user"
+msgstr ""
+
+#: includes/sources/cpt-source.php:51
+msgid "NY Times"
+msgstr ""
+
+#: includes/sources/cpt-source.php:52
+msgid "BBC News"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:8
+msgid "Source Logs"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:9
+msgid "Source Log"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:10
+msgid "Logs"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:11
+msgid "New Log"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:12
+msgid "Add New Log"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:13
+msgid "Edit Log"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:14
+msgid "New Log"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:15
+msgid "View Log"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:16
+msgid "Search Logs"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:17
+msgid "No logs found"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:18
+msgid "No logs in trash"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:25
+msgid "Source Logs"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:42
+msgid "Log Details"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:58
+msgid "Source not found"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:65
+msgid "Source:"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:67
+msgid "Edit Source"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:72
+msgid "Log Type:"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:75
+msgid "Status:"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:78
+msgid "Date/Time:"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:81
+msgid "Posts Created:"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:84
+msgid "Execution Time:"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:90
+msgid "Additional Details:"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:100
+msgid "Source removed"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:107
+msgid "All Statuses"
+msgstr ""
+
+#: includes/sources/cpt-logs.php:114
+msgid "All Sources"
+msgstr ""
+
+# New strings added for layout reorganization
+#: includes/sources/cpt-source.php:265
+msgid "Source Type"
+msgstr ""
+
+#: includes/sources/cpt-source.php:287
+msgid "Keyword / Hashtag / Term"
+msgstr ""
+
+#: includes/sources/cpt-source.php:292
+msgid "Source URL(s)"
+msgstr ""
+
+#: includes/sources/cpt-source.php:377
+msgid "Maximum items per URL"
+msgstr ""
+
+#: includes/sources/cpt-source.php:380
+msgid "URL Limit:"
+msgstr ""
+
+#: includes/sources/cpt-source.php:380
+msgid "Maximum number of items to process from each individual URL."
+msgstr ""
+
+#: includes/sources/cpt-source.php:381
+msgid "Example:"
+msgstr ""
+
+#: includes/sources/cpt-source.php:381
+msgid "If set to 10, each RSS feed will return at most 10 items."
+msgstr ""
+
+#: includes/sources/cpt-source.php:382
+msgid "Useful for:"
+msgstr ""
+
+#: includes/sources/cpt-source.php:382
+msgid "Control AI tokens and avoid content overload."
+msgstr ""
+
+#: includes/sources/cpt-source.php:387
+msgid "CSS Selector (for scraper)"
+msgstr ""
+
+#: includes/sources/cpt-source.php:388
+msgid "Ex: .article-content, #main .entry"
+msgstr ""
+
+#: includes/sources/cpt-source.php:392
+msgid "Country/Region"
+msgstr ""
+
+#: includes/sources/cpt-source.php:393
+msgid "Ex: US, BR"
+msgstr ""
+
+#: includes/sources/cpt-source.php:397
+msgid "Language"
+msgstr ""
+
+#: includes/sources/cpt-source.php:398
+msgid "Ex: en, pt"
+msgstr ""
+
+#: includes/sources/cpt-source.php:402
+msgid "Category (from source)"
+msgstr ""
+
+#: includes/sources/cpt-source.php:407
+msgid "Freshness"
+msgstr ""
+
+#: includes/sources/cpt-source.php:80
+msgid "Day"
+msgstr ""
+
+#: includes/sources/cpt-source.php:81
+msgid "Week"
+msgstr ""
+
+#: includes/sources/cpt-source.php:82
+msgid "Month"
+msgstr ""
+
+#: includes/sources/cpt-source.php:431
+msgid "Execute Now"
+msgstr ""
+
+
+
+# Post creation action buttons
+msgid "Create this post"
+msgstr ""
+
+msgid "Create this post with AI"
+msgstr ""
+
+msgid "Hide AI options"
+msgstr ""
+
+msgid "Select AI Prompt:"
+msgstr ""
+
+msgid "-- Select an AI Prompt --"
+msgstr ""
+
+msgid "Create with selected AI Prompt"
+msgstr ""
+
+msgid "Cancel"
+msgstr ""
+
+msgid "Creating..."
+msgstr ""
+
+msgid "Creating post..."
+msgstr ""
+
+msgid "Creating with AI..."
+msgstr ""
+
+msgid "Processing with AI..."
+msgstr ""
+
+msgid "Edit Post"
+msgstr ""
+
+msgid "View Post"
+msgstr ""
+
+msgid "Edit AI Post"
+msgstr ""
+
+msgid "View AI Post"
+msgstr ""
+
+msgid "Please select an AI Prompt first."
+msgstr ""
+
+msgid "Permission denied"
+msgstr ""
+
+msgid "Invalid data provided"
+msgstr ""
+
+msgid "Invalid source"
+msgstr ""
+
+msgid "Invalid AI Prompt"
+msgstr ""
+
+msgid "Untitled Post"
+msgstr ""
+
+msgid "No image URL provided"
+msgstr ""
+
+# Variables help section
+msgid "Available Variables for AI"
+msgstr ""
+
+msgid "Use these variables to give rich context to AI about your site and content:"
+msgstr ""
+
+msgid "Categories & Content"
+msgstr ""
+
+msgid "Date/Time/Context"
+msgstr ""
+
+msgid "Users & Site"
+msgstr ""
+
+msgid "Posts & Statistics"
+msgstr ""
+
+msgid "SEO & Keywords"
+msgstr ""
+
+msgid "Analytics & Trends"
+msgstr ""
+
+msgid "Examples for better AI posts:"
+msgstr ""
+
+msgid "Based on the sources below, create a relevant post for [site-name]:"
+msgstr ""
+
+msgid "Additional context: today is [day-name], [date-now]."
+msgstr ""
+
+msgid "Popular posts: [popular-posts-max-3]."
+msgstr ""
+
+msgid "Recent posts: [recent-posts-max-5]."
+msgstr ""
+
+# AI Mode and Image Model selection
+msgid "Per Item Processing"
+msgstr ""
+
+msgid "Rewrite each item individually with AI"
+msgstr ""
+
+msgid "Aggregate Processing"
+msgstr ""
+
+msgid "Create a single post from all items combined"
+msgstr ""
+
+msgid "Choose how the AI will process the source data. Per item creates multiple posts, aggregate creates one comprehensive post."
+msgstr ""
+
+msgid "Default"
+msgstr ""
+
+msgid "High quality"
+msgstr ""
+
+msgid "Standard quality"
+msgstr ""
+
+msgid "AI Image Model"
+msgstr ""
+
+msgid "Select the AI model to use for image generation. Models are loaded from OpenAI API. DALL·E 3 provides the highest quality images."
+msgstr ""
+
+msgid "Refresh Models"
+msgstr ""
+
+msgid "Refreshing..."
+msgstr ""
+
+msgid "Error:"
+msgstr ""
+
+msgid "Error refreshing models. Please try again."
+msgstr ""
+
+msgid "No image models found in OpenAI API"
+msgstr ""
+
+msgid "Found %d image models from OpenAI API"
+msgstr ""
+
+msgid "No sources available."
+msgstr ""
+
+msgid "Create your first source"
+msgstr ""
+
+msgid "Click to select/deselect sources. Selected sources will be processed and available to agents via [sources] variable."
+msgstr ""
+
+msgid "Do not generate AI image (use source image if available)"
+msgstr ""
+
+# Enhanced logging interface
+msgid "Agent Information"
+msgstr ""
+
+msgid "API Information"
+msgstr ""
+
+msgid "Source Information"
+msgstr ""
+
+msgid "Environment"
+msgstr ""
+
+msgid "Request Context"
+msgstr ""
+
+msgid "User Context"
+msgstr ""
+
+msgid "Debug Information"
+msgstr ""
+
+msgid "Structured Data (Kibana-style)"
+msgstr ""
+
+msgid "Toggle JSON View"
+msgstr ""
+
+msgid "Copy JSON"
+msgstr ""
+
+msgid "Show JSON View"
+msgstr ""
+
+msgid "Show Key-Value View"
+msgstr ""
+
+msgid "Copied!"
+msgstr ""
+
+msgid "Legacy Details:"
+msgstr ""
+
+msgid "Endpoint:"
+msgstr ""
+
+msgid "Method:"
+msgstr ""
+
+msgid "Response Time:"
+msgstr ""
+
+msgid "Tokens Used:"
+msgstr ""
+
+msgid "HTTP Status:"
+msgstr ""
+
+msgid "Plugin Version:"
+msgstr ""
+
+msgid "PHP Version:"
+msgstr ""
+
+msgid "WP Version:"
+msgstr ""
+
+msgid "Memory Usage:"
+msgstr ""
+
+msgid "Memory Peak:"
+msgstr ""
+
+msgid "Execution Time:"
+msgstr ""
+
+msgid "User ID:"
+msgstr ""
+
+msgid "Login:"
+msgstr ""
+
+msgid "Roles:"
+msgstr ""
+
+msgid "File:"
+msgstr ""
+
+msgid "Line:"
+msgstr ""
+
+msgid "Function:"
+msgstr ""
+
+msgid "Is AJAX:"
+msgstr ""
+
+msgid "Is Cron:"
+msgstr ""
+
+msgid "Is Admin:"
+msgstr ""
+
+# Cron configuration
+msgid "Automatic Execution (Cron)"
+msgstr ""
+
+msgid "Quick Presets"
+msgstr ""
+
+msgid "Every 6 hours"
+msgstr ""
+
+msgid "4 times per day"
+msgstr ""
+
+msgid "Every 12 hours"
+msgstr ""
+
+msgid "2 times per day"
+msgstr ""
+
+msgid "Daily"
+msgstr ""
+
+msgid "At midnight"
+msgstr ""
+
+msgid "Daily 9 AM"
+msgstr ""
+
+msgid "Business hours"
+msgstr ""
+
+msgid "Weekly"
+msgstr ""
+
+msgid "Monday midnight"
+msgstr ""
+
+msgid "Disabled"
+msgstr ""
+
+msgid "Manual only"
+msgstr ""
+
+msgid "Custom Schedule"
+msgstr ""
+
+msgid "Validate"
+msgstr ""
+
+msgid "Cron Expression Help"
+msgstr ""
+
+msgid "Day of week (0-7, 0=Sunday)"
+msgstr ""
+
+msgid "Month (1-12)"
+msgstr ""
+
+msgid "Day of month (1-31)"
+msgstr ""
+
+msgid "Hour (0-23)"
+msgstr ""
+
+msgid "Minute (0-59)"
+msgstr ""
+
+msgid "Daily at midnight"
+msgstr ""
+
+msgid "Daily at 9 AM"
+msgstr ""
+
+msgid "Weekly on Monday"
+msgstr ""
+
+msgid "Monthly on 1st day"
+msgstr ""
+
+msgid "Configure automatic execution schedule. Leave empty to disable automatic execution. Use presets for common schedules or enter custom cron expression."
+msgstr ""
+
+msgid "Cron expression is empty. Automatic execution will be disabled."
+msgstr ""
+
+msgid "Validating..."
+msgstr ""
+
+msgid "Next runs:"
+msgstr ""
+
+msgid "Error validating cron expression."
+msgstr ""
+
+msgid "Cron expression cannot be empty"
+msgstr ""
+
+msgid "Valid cron expression: %s"
+msgstr ""
+
+msgid "Invalid cron expression: %s"
+msgstr ""
+
+msgid "Weekly on Monday at midnight"
+msgstr ""
+
+msgid "Monthly on the 1st at midnight"
+msgstr ""
+
+msgid "Every 15 minutes"
+msgstr ""
+
+msgid "Every 30 minutes"
+msgstr ""
+
+msgid "Every hour"
+msgstr ""
+
+msgid "Every 2 hours"
+msgstr ""
+
+msgid "Every 4 hours"
+msgstr ""
+
+msgid "Every 8 hours"
+msgstr ""
+
+msgid "every minute"
+msgstr ""
+
+msgid "every %d minutes"
+msgstr ""
+
+msgid "at minute %d"
+msgstr ""
+
+msgid "every %d hours"
+msgstr ""
+
+msgid "at %d:00"
+msgstr ""
+
+msgid "Custom schedule"
+msgstr ""
+
+msgid "Execution Status"
+msgstr ""
+
+msgid "Click refresh to check execution status..."
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "Global cron is currently executing"
+msgstr ""
+
+msgid "No global execution running"
+msgstr ""
+
+msgid "This prompt is currently executing"
+msgstr ""
+
+msgid "This prompt is idle"
+msgstr ""
+
+msgid "Last run:"
+msgstr ""
+
+msgid "Error checking status"
+msgstr ""
+
+msgid "Orphaned locks cleaned successfully"
+msgstr ""
+
+msgid "Post created!"
+msgstr ""
+
+msgid "AI Post created!"
+msgstr ""
+
+msgid "Edit"
+msgstr ""
+
+msgid "View"
+msgstr ""
+
+msgid "Invalid AI result format"
+msgstr ""
+
+msgid "Untitled AI Post"
+msgstr ""

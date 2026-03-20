@@ -1,0 +1,417 @@
+# Copyright (C) 2024 Rodrigo Matheus
+# This file is distributed under the same license as the AI Power package.
+msgid ""
+msgstr ""
+"Project-Id-Version: AI Power 1.0.1\n"
+"Report-Msgid-Bugs-To: rodrigorizando@gmail.com\n"
+"POT-Creation-Date: 2024-08-30 00:00+0000\n"
+"PO-Revision-Date: 2024-08-30 00:00+0000\n"
+"Last-Translator: Rodrigo Matheus <rodrigorizando@gmail.com>\n"
+"Language-Team: English (United States) <rodrigorizando@gmail.com>\n"
+"Language: en_US\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ai-power.php:25
+msgid "AI Power"
+msgstr "AI Power"
+
+#: includes/plugin_includes.php:15
+msgid "AI Power"
+msgstr "AI Power"
+
+#: includes/plugin_includes.php:25
+msgid "Dashboard"
+msgstr "Dashboard"
+
+#: includes/plugin_includes.php:35
+msgid "AI Prompts"
+msgstr "AI Prompts"
+
+#: includes/plugin_includes.php:45
+msgid "Sources"
+msgstr "Sources"
+
+#: includes/plugin_includes.php:55
+msgid "Logs"
+msgstr "Logs"
+
+#: includes/plugin_includes.php:65
+msgid "Settings"
+msgstr "Settings"
+
+#: includes/sources/cpt-source.php:8
+msgid "Sources"
+msgstr "Sources"
+
+#: includes/sources/cpt-source.php:9
+msgid "Source"
+msgstr "Source"
+
+#: includes/sources/cpt-source.php:11
+msgid "New Source"
+msgstr "New Source"
+
+#: includes/sources/cpt-source.php:12
+msgid "Add New Source"
+msgstr "Add New Source"
+
+#: includes/sources/cpt-source.php:13
+msgid "Edit Source"
+msgstr "Edit Source"
+
+#: includes/sources/cpt-source.php:15
+msgid "View Source"
+msgstr "View Source"
+
+#: includes/sources/cpt-source.php:16
+msgid "Search Sources"
+msgstr "Search Sources"
+
+#: includes/sources/cpt-source.php:17
+msgid "No sources found"
+msgstr "No sources found"
+
+#: includes/sources/cpt-source.php:18
+msgid "No source in the trash"
+msgstr "No source in the trash"
+
+#: includes/sources/cpt-source.php:32
+msgid "Source Configuration"
+msgstr "Source Configuration"
+
+#: includes/sources/cpt-source.php:44
+msgid "RSS Feed"
+msgstr "RSS Feed"
+
+#: includes/sources/cpt-source.php:45
+msgid "Google News"
+msgstr "Google News"
+
+#: includes/sources/cpt-source.php:46
+msgid "Bing News"
+msgstr "Bing News"
+
+#: includes/sources/cpt-source.php:47
+msgid "Page scraper"
+msgstr "Page scraper"
+
+#: includes/sources/cpt-source.php:48
+msgid "Reddit"
+msgstr "Reddit"
+
+#: includes/sources/cpt-source.php:49
+msgid "Reddit search"
+msgstr "Reddit search"
+
+#: includes/sources/cpt-source.php:50
+msgid "YouTube"
+msgstr "YouTube"
+
+#: includes/sources/cpt-source.php:51
+msgid "Vimeo"
+msgstr "Vimeo"
+
+#: includes/sources/cpt-source.php:52
+msgid "Dailymotion"
+msgstr "Dailymotion"
+
+#: includes/sources/cpt-source.php:53
+msgid "SoundCloud"
+msgstr "SoundCloud"
+
+#: includes/sources/cpt-source.php:54
+msgid "iTunes"
+msgstr "iTunes"
+
+#: includes/sources/cpt-source.php:55
+msgid "Flickr"
+msgstr "Flickr"
+
+#: includes/sources/cpt-source.php:56
+msgid "Medium search"
+msgstr "Medium search"
+
+#: includes/sources/cpt-source.php:57
+msgid "Medium user"
+msgstr "Medium user"
+
+#: includes/sources/cpt-source.php:58
+msgid "NY Times"
+msgstr "NY Times"
+
+#: includes/sources/cpt-source.php:59
+msgid "BBC News"
+msgstr "BBC News"
+
+# New strings added for layout reorganization
+msgid "Source Type"
+msgstr "Source Type"
+
+msgid "Keyword / Hashtag / Term"
+msgstr "Keyword / Hashtag / Term"
+
+msgid "Source URL(s)"
+msgstr "Source URL(s)"
+
+msgid "Maximum items per URL"
+msgstr "Maximum items per URL"
+
+msgid "URL Limit:"
+msgstr "URL Limit:"
+
+msgid "Maximum number of items to process from each individual URL."
+msgstr "Maximum number of items to process from each individual URL."
+
+msgid "Example:"
+msgstr "Example:"
+
+msgid "If set to 10, each RSS feed will return at most 10 items."
+msgstr "If set to 10, each RSS feed will return at most 10 items."
+
+msgid "Useful for:"
+msgstr "Useful for:"
+
+msgid "Control AI tokens and avoid content overload."
+msgstr "Control AI tokens and avoid content overload."
+
+msgid "CSS Selector (for scraper)"
+msgstr "CSS Selector (for scraper)"
+
+msgid "Ex: .article-content, #main .entry"
+msgstr "Ex: .article-content, #main .entry"
+
+msgid "Country/Region"
+msgstr "Country/Region"
+
+msgid "Ex: US, BR"
+msgstr "Ex: US, BR"
+
+msgid "Language"
+msgstr "Language"
+
+msgid "Ex: en, pt"
+msgstr "Ex: en, pt"
+
+msgid "Category (from source)"
+msgstr "Category (from source)"
+
+msgid "Freshness"
+msgstr "Freshness"
+
+msgid "Day"
+msgstr "Day"
+
+msgid "Week"
+msgstr "Week"
+
+msgid "Month"
+msgstr "Month"
+
+msgid "Execute Now"
+msgstr "Execute Now"
+
+
+
+# Post creation action buttons
+msgid "Create this post"
+msgstr "Create this post"
+
+msgid "Create this post with AI"
+msgstr "Create this post with AI"
+
+msgid "Hide AI options"
+msgstr "Hide AI options"
+
+msgid "Select AI Prompt:"
+msgstr "Select AI Prompt:"
+
+msgid "-- Select an AI Prompt --"
+msgstr "-- Select an AI Prompt --"
+
+msgid "Create with selected AI Prompt"
+msgstr "Create with selected AI Prompt"
+
+msgid "Cancel"
+msgstr "Cancel"
+
+msgid "Creating..."
+msgstr "Creating..."
+
+msgid "Creating post..."
+msgstr "Creating post..."
+
+msgid "Creating with AI..."
+msgstr "Creating with AI..."
+
+msgid "Processing with AI..."
+msgstr "Processing with AI..."
+
+msgid "Edit Post"
+msgstr "Edit Post"
+
+msgid "View Post"
+msgstr "View Post"
+
+msgid "Edit AI Post"
+msgstr "Edit AI Post"
+
+msgid "View AI Post"
+msgstr "View AI Post"
+
+msgid "Please select an AI Prompt first."
+msgstr "Please select an AI Prompt first."
+
+msgid "Permission denied"
+msgstr "Permission denied"
+
+msgid "Invalid data provided"
+msgstr "Invalid data provided"
+
+msgid "Invalid source"
+msgstr "Invalid source"
+
+msgid "Invalid AI Prompt"
+msgstr "Invalid AI Prompt"
+
+msgid "Untitled Post"
+msgstr "Untitled Post"
+
+msgid "No image URL provided"
+msgstr "No image URL provided"
+
+msgid "Post created!"
+msgstr "Post created!"
+
+msgid "AI Post created!"
+msgstr "AI Post created!"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "View"
+msgstr "View"
+
+msgid "Invalid AI result format"
+msgstr "Invalid AI result format"
+
+msgid "Untitled AI Post"
+msgstr "Untitled AI Post"
+
+# Variables help section
+msgid "Available Variables for AI"
+msgstr "Available Variables for AI"
+
+msgid "Use these variables to give rich context to AI about your site and content:"
+msgstr "Use these variables to give rich context to AI about your site and content:"
+
+msgid "Categories & Content"
+msgstr "Categories & Content"
+
+msgid "Date/Time/Context"
+msgstr "Date/Time/Context"
+
+msgid "Users & Site"
+msgstr "Users & Site"
+
+msgid "Posts & Statistics"
+msgstr "Posts & Statistics"
+
+msgid "SEO & Keywords"
+msgstr "SEO & Keywords"
+
+msgid "Analytics & Trends"
+msgstr "Analytics & Trends"
+
+msgid "Examples for better AI posts:"
+msgstr "Examples for better AI posts:"
+
+msgid "Based on the sources below, create a relevant post for [site-name]:"
+msgstr "Based on the sources below, create a relevant post for [site-name]:"
+
+msgid "Additional context: today is [day-name], [date-now]."
+msgstr "Additional context: today is [day-name], [date-now]."
+
+msgid "Popular posts: [popular-posts-max-3]."
+msgstr "Popular posts: [popular-posts-max-3]."
+
+msgid "Recent posts: [recent-posts-max-5]."
+msgstr "Recent posts: [recent-posts-max-5]."
+
+# AI Mode and Image Model selection
+msgid "Per Item Processing"
+msgstr "Per Item Processing"
+
+msgid "Rewrite each item individually with AI"
+msgstr "Rewrite each item individually with AI"
+
+msgid "Aggregate Processing"
+msgstr "Aggregate Processing"
+
+msgid "Create a single post from all items combined"
+msgstr "Create a single post from all items combined"
+
+msgid "Choose how the AI will process the source data. Per item creates multiple posts, aggregate creates one comprehensive post."
+msgstr "Choose how the AI will process the source data. Per item creates multiple posts, aggregate creates one comprehensive post."
+
+msgid "Default"
+msgstr "Default"
+
+msgid "High quality"
+msgstr "High quality"
+
+msgid "Standard quality"
+msgstr "Standard quality"
+
+msgid "AI Image Model"
+msgstr "AI Image Model"
+
+msgid "Select the AI model to use for image generation. Models are loaded from OpenAI API. DALL·E 3 provides the highest quality images."
+msgstr "Select the AI model to use for image generation. Models are loaded from OpenAI API. DALL·E 3 provides the highest quality images."
+
+msgid "Refresh Models"
+msgstr "Refresh Models"
+
+msgid "Refreshing..."
+msgstr "Refreshing..."
+
+msgid "Error:"
+msgstr "Error:"
+
+msgid "Error refreshing models. Please try again."
+msgstr "Error refreshing models. Please try again."
+
+msgid "No image models found in OpenAI API"
+msgstr "No image models found in OpenAI API"
+
+msgid "Found %d image models from OpenAI API"
+msgstr "Found %d image models from OpenAI API"
+
+msgid "No sources available."
+msgstr "No sources available."
+
+msgid "Create your first source"
+msgstr "Create your first source"
+
+msgid "Click to select/deselect sources. Selected sources will be processed and available to agents via [sources] variable."
+msgstr "Click to select/deselect sources. Selected sources will be processed and available to agents via [sources] variable."
+
+msgid "Do not generate AI image (use source image if available)"
+msgstr "Do not generate AI image (use source image if available)"
+
+msgid "Post created!"
+msgstr "Post created!"
+
+msgid "AI Post created!"
+msgstr "AI Post created!"
+
+msgid "Edit"
+msgstr "Edit"
+
+msgid "View"
+msgstr "View"
+
+msgid "Invalid AI result format"
+msgstr "Invalid AI result format"

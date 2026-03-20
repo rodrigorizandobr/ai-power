@@ -1,0 +1,59 @@
+# Poedit Configuration File
+# This file helps configure Poedit for the AI Power plugin
+
+[poedit]
+# Plugin information
+plugin_name = AI Power
+plugin_version = 1.0.0
+text_domain = ai-power
+domain_path = /languages
+
+# Source files to scan
+source_files = 
+    *.php
+    includes/**/*.php
+
+# Exclude patterns
+exclude_patterns = 
+    vendor/**
+    node_modules/**
+    *.min.js
+    *.min.css
+
+# Keywords for extraction
+keywords = 
+    __
+    _e
+    esc_html__
+    esc_attr__
+    _n
+    _x
+    _ex
+
+# Headers
+headers = 
+    Project-Id-Version: AI Power 1.0.0
+    Report-Msgid-Bugs-To: rodrigorizando@gmail.com
+    POT-Creation-Date: 2024-01-01 00:00+0000
+    PO-Revision-Date: 2024-MO-DA HO:MI+ZONE
+    Last-Translator: FULL NAME <EMAIL@ADDRESS>
+    Language-Team: LANGUAGE <LL@li.org>
+    MIME-Version: 1.0
+    Content-Type: text/plain; charset=UTF-8
+    Content-Transfer-Encoding: 8bit
+
+# Translation memory
+translation_memory = true
+translation_memory_auto = true
+
+# Quality checks
+quality_checks = true
+quality_checks_auto = true
+
+# Spell checking
+spell_check = true
+spell_check_language = en_US
+
+# Auto-completion
+auto_completion = true
+auto_completion_auto = true
