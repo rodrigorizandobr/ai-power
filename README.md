@@ -78,6 +78,30 @@ Each "AI Prompt" is a Custom Post Type with:
 - Option to disable featured image
 - Individual cron schedule
 
+## Screenshots
+
+![Screenshot 1](prints/print-1.png)
+
+![Screenshot 2](prints/print-2.png)
+
+![Screenshot 3](prints/print-3.png)
+
+![Screenshot 4](prints/print-4.png)
+
+![Screenshot 5](prints/print-5.png)
+
+![Screenshot 6](prints/print-6.png)
+
+![Screenshot 7](prints/print-7.png)
+
+![Screenshot 8](prints/print-8.png)
+
+![Screenshot 9](prints/print-9.png)
+
+![Screenshot 10](prints/print-10.png)
+
+![Screenshot 11](prints/print-11.png)
+
 ## Requirements
 
 - WordPress 5.0+
